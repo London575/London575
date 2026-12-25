@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hello there, I'm London575
 
-<!--
-**London575/London575** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer who big on 3D printing
 
-Here are some ideas to get you started:
+I'm a technical writer. First, solve the problem. Then write the code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Toolbox
+
+- Zig
+- C#
+- JavaScript
+- Rust & WebAssembly
+- Python & PyTorch
+
+## Right now
+
+- 📍 Around Palo Alto USA
+- 📚 Learning TypeScript and Swift
+- 🔨 Building a parser for an obscure format
+
+## Quick intro
+
+- 🔭 Currently building a data pipeline
+- 🌱 Learning Slovak and Bulgarian
+
+_That's all for now — have a great day._
+
+---
+
+_Stay hungry, stay foolish. — Stewart Brand_
